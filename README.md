@@ -14,7 +14,7 @@ I build two kinds of things in Python: **LLM applications** that are meant to ru
 
 | Project | What it shows | Live |
 | --- | --- | --- |
-| [secure-rag-rbac-chatbot](https://github.com/palakbhati/secure-rag-rbac-chatbot) | RAG with role-based access enforced inside the vector store (Qdrant payload filters), two-layer prompt-injection guardrails, PII redaction, Ragas evaluation that blocks PRs in CI, LangSmith tracing, per-request cost tracking | [Demo](https://secure-rag-rbac-chatbot-534831126239.asia-south1.run.app/) |
+| [secure-rag-rbac-assistant](https://github.com/palakbhati/secure-rag-rbac-assistant) | Role-based RAG and text-to-SQL assistant: users only get answers from data their role can access. Built with FastAPI, Streamlit, LangChain, Groq, Cohere, ChromaDB and DuckDB. | [Demo](https://rbac-ui-ze5f.onrender.com/) |
 | [nlp-log-classification](https://github.com/palakbhati/nlp-log-classification) | Hybrid classifier that routes each log to regex, MiniLM embeddings + Logistic Regression (99% accuracy on held-out data), or an LLM fallback; DBSCAN clustering to find regex patterns; FastAPI on Cloud Run | [API docs](https://log-classifier-534831126239.asia-south1.run.app/docs) |
 
 ## Python backend projects
