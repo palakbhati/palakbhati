@@ -1,6 +1,6 @@
 # Hi, I'm Palak Bhati
 
-**AI Engineer & Python Developer** | GenAI, RAG, Agents · Django, FastAPI, PostgreSQL | Open-source contributor (Sugar Labs, Kubeflow) | Indore, India
+**AI Engineer & Python Developer** | GenAI, RAG, Agents · Django, FastAPI, PostgreSQL | Open-source contributor (Sugar Labs, apache(airflow) | Indore, India
 
 I build two kinds of things in Python: **LLM applications** that are meant to run in production (access-controlled retrieval, guardrails, evaluation in CI, cost tracking), and **backend web apps** with role-based access, PostgreSQL, Pytest suites and Docker deploys on Google Cloud Run.
 
